@@ -24,6 +24,10 @@
 // makes it a verdict — the exit code, not the agent, decides when the
 // task is finished. The loop cannot be skipped because the gate is
 // mechanical, not a judgment call.
+// Exit 0 is also a universal contract, not invented urgency: every test
+// runner, build tool, and language speaks it, so the line works unchanged
+// across stacks — and because the machine running the command checks the
+// gate, there is nothing left for the agent to negotiate or reinterpret.
 import { chmodSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
